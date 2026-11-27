@@ -714,7 +714,7 @@ function renderOverview() {
 
       <!-- Top KPIs -->
       <div class="grid-6">
-        ${kpi('Total Impressions', fmt(t.impressions), '9.2M reach across all campaigns', 'indigo')}
+        ${kpi('Total Impressions', fmt(t.impressions), 'indigo')}
         ${kpi('Total Clicks', fmtExact(t.clicks), 'Interaction Rate: 2.21%', '')}
         ${kpi('Total Ad Spend', fmtINRShort(t.cost), fmtINR(t.cost) + ' exact', 'gold')}
         ${kpi('Total Conversions', fmtExact(t.conversions), 'Purchases & leads combined', 'indigo')}
